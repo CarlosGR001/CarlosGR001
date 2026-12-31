@@ -136,11 +136,11 @@ evaluation.
 ## 📈 GitHub activity
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=CarlosGR001&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+  <img src="./assets/github-stats.svg" alt="GitHub statistics" />
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=CarlosGR001&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+  <img src="./assets/top-languages.svg" alt="Most used languages" />
 </p>
 
 ---
